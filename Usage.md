@@ -1,4 +1,4 @@
-## Translation Jobs
+## Usage
 
 TMGMT Zanata is a plugin for the Translation Management Tool (TMGMT), so most of the directions for creating and interacting with translation jobs can be taken directly from TMGMT's documentation. Let’s see translation of an article using TMGMT Zanata.
 
