@@ -8,4 +8,4 @@ Working with TMGMT Zanata Plugin
   1. [Installation](https://github.com/zanata/tmgmt_zanata/wiki/Installation)
   2. [Set Up](https://github.com/zanata/tmgmt_zanata/wiki/Set-Up)
   3. [Configuration](https://github.com/zanata/tmgmt_zanata/wiki/Configuration)
-  4. [Translation Jobs](https://github.com/zanata/tmgmt_zanata/wiki/Translation-Jobs)
+  4. [Usage](https://github.com/zanata/tmgmt_zanata/wiki/Usage)
