@@ -1,8 +1,8 @@
 Welcome to the tmgmt_zanata wiki!
 
-TMGMT Zanata is a plugin for Drupal's Translation Management Module TMGMT. The plugin allows TMGMT to send content to a configured Zanata project for translation, and can download translations as they are ready.
+**TMGMT Zanata** is a plugin for Drupal's Translation Management Module TMGMT. The plugin allows TMGMT to send content to a configured Zanata project for translation, and can download translations as they are ready.
 
-Zanata is a web-based system for translators, content creators and developers to manage localization projects.
+[Zanata](http://zanata.org/) is a web-based system for translators, content creators and developers to manage localization projects.
 
 Working with TMGMT Zanata Plugin
   1. [Installation](https://github.com/zanata/tmgmt_zanata/wiki/Installation)
