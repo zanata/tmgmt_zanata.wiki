@@ -1,4 +1,4 @@
-## Usage
+### Usage
 
 TMGMT Zanata is a plugin for the Translation Management Tool (TMGMT), so most of the directions for creating and interacting with translation jobs can be taken directly from TMGMT's documentation. Let’s see translation of an article using TMGMT Zanata.
 
@@ -13,6 +13,8 @@ TMGMT Zanata is a plugin for the Translation Management Tool (TMGMT), so most of
 * Upon request, translation job would be added to cart. Here we can select translator for the added job and submit it. Job items and target language should be verified. As soon as we submit or checkout, page’s content would be pushed to server for translation.
 	
 ![Submit Job](https://raw.githubusercontent.com/sundeep-co-in/sundeep-co-in.github.io/source/source/images/tmgmt_zanata/8_submit.png)
+
+**Multiple Translation Jobs can be checked out for a set of languages at once, Please see [this](https://github.com/zanata/tmgmt_express_checkout/wiki/With-TMGMT-Zanata)**.
 
 * After submission we receive confirmation which looks something like:
 	
